@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Voyage Club — Home</title>
+
+  <meta
+    name="description"
+    content="The Voyage Club — A student community built for dreamers, doers, and explorers."
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- ============================================================
+       EXTRA CSS FOR TOP BANNER
+  ============================================================ -->
+  <style>
+    /* TOP LOGO BANNER */
+    .top-banner {
+      width: 100%;
+      background: #0f172a;
+      padding: 12px 0;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .top-banner-container {
+      width: 92%;
+      max-width: 1400px;
+      margin: auto;
+    }
+
+    .top-banner img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 18px;
+      display: block;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    /* MOBILE RESPONSIVE */
+    @media (max-width: 768px) {
+      .top-banner img {
+        height: 130px;
+        border-radius: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       TOP LOGO BANNER
+       Replace image path with your large horizontal image
+  ============================================================ -->
+  <section class="top-banner">
+    <div class="top-banner-container">
+
+      <!-- Replace this image with your logos banner -->
+      <img
+        src="assets/images/banner1.png"
+        alt="The Voyage Club Partners and Logos"
+      />
+
+      <!-- Example:
+      <img src="assets/images/banner.png" alt="Banner" />
+      -->
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+
+        <a href="index.html" class="logo">
+          <div class="logo-icon">⚓</div>
+          The <span>Voyage</span> Club
+        </a>
+
+        <!-- Desktop Nav -->
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="recruitment.html">Join Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="recruitment.html" class="nav-cta">
+              Apply Now →
+            </a>
+          </li>
+        </ul>
+
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <ul class="mobile-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="recruitment.html">Join Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="home">
+
+    <!-- Background blobs -->
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="hero-grid"></div>
+
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Recruiting Now — Apply Today
+        </div>
+
+        <h1>
+          Chart Your Own<br />
+          <span class="highlight">Voyage.</span>
+        </h1>
+
+        <p class="hero-desc">
+          A student community where curiosity meets ambition.
+          We explore ideas, build connections, and create
+          experiences that go beyond the classroom.
+        </p>
+
+        <div class="hero-actions">
+          <a href="recruitment.html" class="btn btn-primary">
+            Join The Club →
+          </a>
+
+          <a href="about.html" class="btn btn-ghost">
+            Learn More
+          </a>
+        </div>
+
+        <!-- Stats row -->
+        <div class="hero-stats">
+
+          <div class="stat-item">
+            <div class="stat-num" data-count="200" data-suffix="+">
+              0+
+            </div>
+            <div class="stat-label">Active Members</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-num" data-count="30" data-suffix="+">
+              0+
+            </div>
+            <div class="stat-label">Events Hosted</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-num" data-count="5">
+              0
+            </div>
+            <div class="stat-label">Core Teams</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-num" data-count="3">
+              0
+            </div>
+            <div class="stat-label">Years Running</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CLUB INTRODUCTION
+  ============================================================ -->
+  <section class="about-intro">
+    <div class="container">
+
+      <div class="about-intro-inner">
+
+        <!-- Image -->
+        <div class="about-img-wrap fade-in">
+
+          <img
+            src="assets/images/photo1.jpeg"
+            alt="Club activity"
+          />
+
+          <div class="about-img-accent"></div>
+        </div>
+
+        <!-- Text -->
+        <div class="fade-in fade-in-delay-1">
+
+          <span class="section-label">
+            Who We Are
+          </span>
+
+          <h2 class="section-title">
+            More Than a Club — It's a Movement
+          </h2>
+
+          <div class="divider"></div>
+
+          <p style="color: var(--muted); margin-bottom: 1.25rem;">
+            The Voyage Club is a student-led organisation
+            dedicated to fostering innovation, leadership,
+            and community. We bring together curious minds
+            from all departments to collaborate, grow,
+            and create impact.
+          </p>
+
+          <p style="color: var(--muted); margin-bottom: 2rem;">
+            Whether you're passionate about technology,
+            design, communication, or marketing —
+            there's a place for you on board.
+          </p>
+
+          <a href="about.html" class="btn btn-outline">
+            Discover Our Story →
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- ============================================================ UPCOMING EVENTS PREVIEW ============================================================ --> <section class="events-section"> <div class="container"> <div class="section-header fade-in"> <div> <span class="section-label">What's Happening</span> <h2 class="section-title">Upcoming Events</h2> </div> <a href="events.html" class="btn btn-ghost btn-sm">View All →</a> </div> <div class="grid-3"> <!-- Event Card 1 --> <div class="card event-card fade-in"> <div class="event-img"> <!-- Replace IMAGE_LINK_HERE --> <img src="assets/images/photo2.jpg" alt="Event Image"> <!-- <img src="IMAGE_LINK_HERE" alt="Event" /> --> </div> <span class="event-tag">Workshop</span> <h3>Leadership Bootcamp 2025</h3> <div class="event-meta"> <span>📅 15 Aug 2025</span> <span>📍 Main Auditorium</span> </div> <p>An intensive two-day bootcamp to sharpen your leadership and communication skills.</p> <a href="events.html" class="btn btn-outline btn-sm">Learn More →</a> </div> <!-- Event Card 2 --> <div class="card event-card fade-in fade-in-delay-1"> <div class="event-img"> <img src="assets/images/photo3.jpg" alt="Event Image"> </div> <span class="event-tag purple">Networking</span> <h3>Founders & Innovators Meet</h3> <div class="event-meta"> <span>📅 22 Aug 2025</span> <span>📍 Innovation Hub</span> </div> <p>Connect with startup founders, industry leaders, and fellow innovators from your campus.</p> <a href="events.html" class="btn btn-outline btn-sm">Learn More →</a> </div> <!-- Event Card 3 --> <div class="card event-card fade-in fade-in-delay-2"> <div class="event-img"> <img src="assets/images/photo4.jpeg" alt="Event Image"> </div> <span class="event-tag">Competition</span> <h3>Annual Case Challenge</h3> <div class="event-meta"> <span>📅 5 Sep 2025</span> <span>📍 Seminar Hall B</span> </div> <p>Solve real-world business problems, compete in teams, and win exciting prizes.</p> <a href="events.html" class="btn btn-outline btn-sm">Learn More →</a> </div> </div> </div> </section> <!-- ============================================================ RECRUITMENT PREVIEW ============================================================ --> <section class="recruitment-preview section-bg-alt"> <div class="container"> <span class="section-label fade-in">Recruitment Open</span> <h2 class="section-title fade-in">Find Your Team</h2> <div class="divider fade-in"></div> <p class="section-subtitle fade-in"> We're looking for passionate students ready to make their mark. Pick your domain and start your voyage. </p> <div class="teams-row fade-in"> <span class="team-pill">⚙️ Technical Team</span> <span class="team-pill">📸 Media Team</span> <span class="team-pill">📣 PR Team</span> <span class="team-pill">🎨 Design Team</span> <span class="team-pill">📈 Marketing Team</span> </div> <a href="recruitment.html" class="btn btn-primary fade-in">Apply Now — It's Free →</a> </div> </section>
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+
+          <a href="index.html" class="logo">
+            <div class="logo-icon">⚓</div>
+            The <span>Voyage</span> Club
+          </a>
+
+          <p>
+            Exploring ideas, building connections,
+            and creating impact — one voyage at a time.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="team.html">Our Team</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact</h4>
+
+          <ul>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li>
+              <a href="mailto:hello@voyageclub.com">
+                hello@voyageclub.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2025 The Voyage Club. All rights reserved.</span>
+        <span>Made with ❤️ by the Club Team</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>

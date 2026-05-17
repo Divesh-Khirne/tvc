@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — The Voyage Club</title>
+  <meta name="description" content="Get in touch with The Voyage Club." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">⚓</div>
+          The <span>Voyage</span> Club
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="recruitment.html">Join Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="recruitment.html" class="nav-cta">Apply Now →</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="mobile-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="recruitment.html">Join Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="container">
+      <span class="section-label">Say Hello</span>
+      <h1>Get in <span style="color:var(--cyan)">Touch</span></h1>
+      <p>Have a question, collaboration idea, or just want to chat? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info fade-in">
+          <div>
+            <span class="section-label">Contact Details</span>
+            <h2 class="section-title" style="font-size:1.9rem;">Let's Start a Conversation</h2>
+            <div class="divider"></div>
+            <p style="color:var(--muted); font-size:0.95rem;">
+              Whether you're a student, faculty member, sponsor, or just curious — drop us a message
+              and we'll get back to you as soon as possible.
+            </p>
+          </div>
+
+          <!-- Email -->
+          <div class="contact-item">
+            <div class="contact-icon-wrap">✉️</div>
+            <div class="contact-item-text">
+              <strong>Email Us</strong>
+              <!-- Replace with your actual club email -->
+              <span><a href="mailto:hello@voyageclub.com" style="color:var(--cyan);">hello@voyageclub.com</a></span>
+            </div>
+          </div>
+
+          <!-- Instagram -->
+          <div class="contact-item">
+            <div class="contact-icon-wrap purple">📷</div>
+            <div class="contact-item-text">
+              <strong>Instagram</strong>
+              <!-- Replace INSTAGRAM_LINK_HERE with your actual link -->
+              <span><a href="INSTAGRAM_LINK_HERE" target="_blank" style="color:var(--purple);">INSTAGRAM_LINK_HERE</a></span>
+            </div>
+          </div>
+
+          <!-- LinkedIn -->
+          <div class="contact-item">
+            <div class="contact-icon-wrap">💼</div>
+            <div class="contact-item-text">
+              <strong>LinkedIn</strong>
+              <!-- Replace LINKEDIN_LINK_HERE with your actual link -->
+              <span><a href="LINKEDIN_LINK_HERE" target="_blank" style="color:var(--cyan);">LINKEDIN_LINK_HERE</a></span>
+            </div>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-item">
+            <div class="contact-icon-wrap purple">📍</div>
+            <div class="contact-item-text">
+              <strong>Find Us</strong>
+              <!-- Replace with your actual campus/location -->
+              <span>Student Activity Centre, [Your Campus Name]</span>
+            </div>
+          </div>
+
+          <!-- Response time note -->
+          <div class="card" style="padding:1.25rem; margin-top:0.5rem; border-color:rgba(126,244,244,0.2);">
+            <p style="font-size:0.85rem; color:var(--muted);">
+              ⏱️ We typically respond within <strong style="color:var(--cyan);">24–48 hours</strong> on working days.
+            </p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="card fade-in fade-in-delay-1" style="padding:2.5rem;">
+          <h3 style="font-size:1.3rem; margin-bottom:0.5rem;">Send us a Message</h3>
+          <p style="font-size:0.88rem; color:var(--muted); margin-bottom:1.75rem;">
+            Fill in the form and we'll be in touch soon.
+          </p>
+
+          <!-- Success message (hidden by default) -->
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent! We'll get back to you within 48 hours.
+          </div>
+
+          <form id="contactForm" class="contact-form" novalidate>
+
+            <!-- Name + Email row -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <!-- Subject -->
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>Select a subject</option>
+                <option value="general">General Enquiry</option>
+                <option value="recruitment">Recruitment / Joining</option>
+                <option value="events">Events &amp; Collaborations</option>
+                <option value="sponsorship">Sponsorship</option>
+                <option value="media">Media &amp; Press</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Send Message →
+            </button>
+
+            <p style="font-size:0.75rem; color:var(--muted); text-align:center; margin-top:0.75rem;">
+              By submitting, you agree to us using your info to respond to your enquiry.
+            </p>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Strip -->
+  <section class="section-bg-alt" style="padding:64px 0;">
+    <div class="container">
+      <div class="text-center fade-in" style="margin-bottom:2.5rem;">
+        <span class="section-label">Quick Answers</span>
+        <h2 class="section-title">Frequently Asked</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card fade-in" style="padding:1.5rem;">
+          <h4 style="margin-bottom:0.4rem; font-size:1rem;">How do I join the club?</h4>
+          <p style="font-size:0.88rem; color:var(--muted);">Head to our <a href="recruitment.html" style="color:var(--cyan);">Recruitment page</a> and apply for the team that interests you most.</p>
+        </div>
+        <div class="card fade-in fade-in-delay-1" style="padding:1.5rem;">
+          <h4 style="margin-bottom:0.4rem; font-size:1rem;">How can my organisation collaborate?</h4>
+          <p style="font-size:0.88rem; color:var(--muted);">Use the contact form above and select "Sponsorship" or "Events & Collaborations".</p>
+        </div>
+        <div class="card fade-in" style="padding:1.5rem;">
+          <h4 style="margin-bottom:0.4rem; font-size:1rem;">Can I attend events without being a member?</h4>
+          <p style="font-size:0.88rem; color:var(--muted);">Most of our events are open to all students. Check the <a href="events.html" style="color:var(--cyan);">Events page</a> for details.</p>
+        </div>
+        <div class="card fade-in fade-in-delay-1" style="padding:1.5rem;">
+          <h4 style="margin-bottom:0.4rem; font-size:1rem;">How do I stay updated?</h4>
+          <p style="font-size:0.88rem; color:var(--muted);">Follow us on Instagram and LinkedIn for the latest updates, event announcements, and news.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">⚓</div>
+            The <span>Voyage</span> Club
+          </a>
+          <p>Exploring ideas, building connections, and creating impact.</p>
+          <div class="footer-social">
+            <a href="INSTAGRAM_LINK_HERE" aria-label="Instagram">📷</a>
+            <a href="LINKEDIN_LINK_HERE" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="team.html">Our Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get Involved</h4>
+          <ul>
+            <li><a href="recruitment.html">Join Us</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="contact.html">Volunteer</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="mailto:hello@voyageclub.com">hello@voyageclub.com</a></li>
+            <li><a href="INSTAGRAM_LINK_HERE">Instagram</a></li>
+            <li><a href="LINKEDIN_LINK_HERE">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 The Voyage Club. All rights reserved.</span>
+        <span>Made with ❤️ by the Club Team</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

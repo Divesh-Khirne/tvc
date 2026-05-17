@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events — The Voyage Club</title>
+  <meta name="description" content="Explore upcoming and past events hosted by The Voyage Club." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">⚓</div>
+          The <span>Voyage</span> Club
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="recruitment.html">Join Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="recruitment.html" class="nav-cta">Apply Now →</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="mobile-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="recruitment.html">Join Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="container">
+      <span class="section-label">What's On</span>
+      <h1>Events &amp; <span style="color:var(--cyan)">Experiences</span></h1>
+      <p>From workshops and competitions to networking nights — every event is a new adventure.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EVENTS LIST
+  ============================================================ -->
+  <section>
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="events-filter fade-in">
+        <button class="filter-btn active" data-filter="all">All Events</button>
+        <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+        <button class="filter-btn" data-filter="past">Past Events</button>
+      </div>
+
+      <!-- ---- UPCOMING EVENTS ---- -->
+      <div style="margin-bottom:3rem;">
+        <h3 style="font-size:1.1rem; color:var(--cyan); font-family:var(--font-display); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:1.5rem;" class="fade-in">
+          📅 Upcoming
+        </h3>
+
+        <div style="display:flex; flex-direction:column; gap:1.5rem;">
+
+          <!-- Event 1 -->
+          <div class="card event-full-card fade-in" data-event-type="upcoming">
+            <div class="event-img">
+              <!-- Replace IMAGE_LINK_HERE -->
+              <img src="assets/images/photo2.jpg" alt="Leadership Bootcamp">
+            </div>
+            <div>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.75rem;">
+                <span class="event-tag">Workshop</span>
+                <span class="event-tag" style="background:rgba(34,197,94,0.12); color:#4ade80; border-color:rgba(34,197,94,0.25);">Upcoming</span>
+              </div>
+              <h2 style="font-size:1.5rem; margin-bottom:0.75rem;">Leadership Bootcamp 2025</h2>
+              <ul class="event-detail-list">
+                <li>📅 15 August 2025, 9:00 AM – 5:00 PM</li>
+                <li>📍 Main Auditorium, Block A</li>
+                <li>👥 Limited to 60 participants</li>
+                <li>💰 Free for club members</li>
+              </ul>
+              <p style="color:var(--muted); font-size:0.95rem; margin-bottom:1.5rem;">
+                An intensive full-day bootcamp designed to build leadership skills through real-world
+                case studies, group challenges, and expert speaker sessions. Walk away with tools you'll
+                use for life.
+              </p>
+              <!-- Replace GOOGLE_FORM_LINK_HERE with your actual Google Form link -->
+              <a href="GOOGLE_FORM_LINK_HERE" target="_blank" class="btn btn-primary">Register Now →</a>
+            </div>
+          </div>
+
+          <!-- Event 2 -->
+          <div class="card event-full-card fade-in" data-event-type="upcoming">
+            <div class="event-img">
+               <img src="assets/images/photo3.jpg" alt="Founders Meet">
+            </div>
+            <div>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.75rem;">
+                <span class="event-tag purple">Networking</span>
+                <span class="event-tag" style="background:rgba(34,197,94,0.12); color:#4ade80; border-color:rgba(34,197,94,0.25);">Upcoming</span>
+              </div>
+              <h2 style="font-size:1.5rem; margin-bottom:0.75rem;">Founders &amp; Innovators Meet</h2>
+              <ul class="event-detail-list">
+                <li>📅 22 August 2025, 6:00 PM – 9:00 PM</li>
+                <li>📍 Innovation Hub, Ground Floor</li>
+                <li>👥 Open to all students</li>
+                <li>💰 Free entry</li>
+              </ul>
+              <p style="color:var(--muted); font-size:0.95rem; margin-bottom:1.5rem;">
+                An evening of conversations with local startup founders, VCs, and student entrepreneurs.
+                Bring your ideas, business cards, and curiosity.
+              </p>
+              <a href="GOOGLE_FORM_LINK_HERE" target="_blank" class="btn btn-primary">Register Now →</a>
+            </div>
+          </div>
+
+          <!-- Event 3 -->
+          <div class="card event-full-card fade-in" data-event-type="upcoming">
+            <div class="event-img">
+              <img src="assets/images/photo4.jpeg" alt="Case Challenge">
+            </div>
+            <div>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.75rem;">
+                <span class="event-tag">Competition</span>
+                <span class="event-tag" style="background:rgba(34,197,94,0.12); color:#4ade80; border-color:rgba(34,197,94,0.25);">Upcoming</span>
+              </div>
+              <h2 style="font-size:1.5rem; margin-bottom:0.75rem;">Annual Case Challenge</h2>
+              <ul class="event-detail-list">
+                <li>📅 5 September 2025, 10:00 AM</li>
+                <li>📍 Seminar Hall B</li>
+                <li>👥 Teams of 3–4 students</li>
+                <li>🏆 Cash prizes worth ₹20,000</li>
+              </ul>
+              <p style="color:var(--muted); font-size:0.95rem; margin-bottom:1.5rem;">
+                Form a team, crack real business problems, and present your solutions to a panel of
+                industry judges. This is your chance to prove your strategic thinking.
+              </p>
+              <a href="GOOGLE_FORM_LINK_HERE" target="_blank" class="btn btn-primary">Register Now →</a>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- / upcoming -->
+
+      <!-- ---- PAST EVENTS ---- -->
+      <div>
+        <h3 style="font-size:1.1rem; color:var(--muted); font-family:var(--font-display); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:1.5rem;" class="fade-in">
+          🕐 Past Events
+        </h3>
+
+        <div class="grid-3">
+
+          <!-- Past Event 1 -->
+          <div class="card event-card fade-in" data-event-type="past" style="opacity:0.75;">
+            <div class="event-img">
+             <img src="assets/images/photo5.jpeg" alt="Design Thinking Sprint">
+            </div>
+            <span class="event-tag" style="background:rgba(120,120,140,0.15); color:var(--muted); border-color:rgba(120,120,140,0.2);">Completed</span>
+            <h3>Design Thinking Sprint</h3>
+            <div class="event-meta">
+              <span>📅 12 Mar 2025</span>
+              <span>📍 Design Studio</span>
+            </div>
+            <p>A fast-paced session where participants tackled user experience challenges through design thinking methodologies.</p>
+          </div>
+
+          <!-- Past Event 2 -->
+          <div class="card event-card fade-in fade-in-delay-1" data-event-type="past" style="opacity:0.75;">
+            <div class="event-img">
+              <img src="assets/images/photo6.jpg" alt="Social Media Masterclass">
+            </div>
+            <span class="event-tag" style="background:rgba(120,120,140,0.15); color:var(--muted); border-color:rgba(120,120,140,0.2);">Completed</span>
+            <h3>Social Media Masterclass</h3>
+            <div class="event-meta">
+              <span>📅 28 Feb 2025</span>
+              <span>📍 Media Lab</span>
+            </div>
+            <p>Industry experts shared strategies for building a powerful personal brand and growing online communities.</p>
+          </div>
+
+          <!-- Past Event 3 -->
+          <div class="card event-card fade-in fade-in-delay-2" data-event-type="past" style="opacity:0.75;">
+            <div class="event-img">
+              <img src="assets/images/photo7.jpg" alt="Club Induction Night">
+            </div>
+            <span class="event-tag" style="background:rgba(120,120,140,0.15); color:var(--muted); border-color:rgba(120,120,140,0.2);">Completed</span>
+            <h3>Club Induction Night</h3>
+            <div class="event-meta">
+              <span>📅 10 Jan 2025</span>
+              <span>📍 Rooftop Terrace</span>
+            </div>
+            <p>Our annual welcome night for new members — an evening of introductions, games, and connections.</p>
+          </div>
+
+        </div>
+      </div><!-- / past events -->
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">⚓</div>
+            The <span>Voyage</span> Club
+          </a>
+          <p>Exploring ideas, building connections, and creating impact.</p>
+          <div class="footer-social">
+            <a href="INSTAGRAM_LINK_HERE" aria-label="Instagram">📷</a>
+            <a href="LINKEDIN_LINK_HERE" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="team.html">Our Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get Involved</h4>
+          <ul>
+            <li><a href="recruitment.html">Join Us</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="contact.html">Volunteer</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="mailto:hello@voyageclub.com">hello@voyageclub.com</a></li>
+            <li><a href="INSTAGRAM_LINK_HERE">Instagram</a></li>
+            <li><a href="LINKEDIN_LINK_HERE">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 The Voyage Club. All rights reserved.</span>
+        <span>Made with ❤️ by the Club Team</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
